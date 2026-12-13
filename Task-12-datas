@@ -1,0 +1,14 @@
+CREATE TABLE capacity_person1 (
+    months INTEGER,
+    starting_size_gb REAL,
+    monthly_growth_gb REAL,
+    reserve_percent REAL,
+    memory_percent REAL,
+    read_iops INTEGER,
+    write_iops INTEGER
+);
+
+INSERT INTO capacity_person1 VALUES
+(1, 50, 10, 20, 25, 100, 50),
+(6, 50, 10, 20, 25, 100, 50),
+(12, 50, 10, 20, 25, 100, 50);
