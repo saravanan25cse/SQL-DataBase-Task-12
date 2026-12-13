@@ -1,0 +1,9 @@
+SELECT
+    months,
+    starting_size_gb + (months * monthly_growth_gb) AS database_size_gb,
+    ROUND((starting_size_gb + (months * monthly_growth_gb)) * 1.20, 2) AS required_disk_gb,
+    ROUND((starting_size_gb + (months * monthly_growth_gb)) * 0.25, 2) AS memory_target_gb,
+    read_iops,
+    write_iops,
+    read_iops + write_iops AS total_iops
+FROM capacity_person1;
